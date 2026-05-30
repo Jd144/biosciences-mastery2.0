@@ -1,0 +1,51 @@
+{
+  "name": "biosciences-mastery2.0",
+  "version": "1.0.0",
+  "description": "BioSciences Mastery Platform v2.0 - Advanced Learning & Assessment Platform",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx,md}\"",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio"
+  },
+  "dependencies": {
+    "react": "19.0.0-rc-0",
+    "react-dom": "19.0.0-rc-0",
+    "next": "15.0.0",
+    "@supabase/supabase-js": "^2.38.0",
+    "@supabase/auth-helpers-nextjs": "^0.8.0",
+    "typescript": "^5.3.3",
+    "tailwindcss": "^3.3.0",
+    "axios": "^1.6.0",
+    "razorpay": "^2.9.0",
+    "openai": "^4.24.0",
+    "framer-motion": "^10.16.0",
+    "react-hot-toast": "^2.4.1",
+    "zustand": "^4.4.1",
+    "zod": "^3.22.4",
+    "recharts": "^2.10.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.2.0",
+    "date-fns": "^2.30.0",
+    "next-intl": "^3.0.0-beta.46"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.55.0",
+    "eslint-config-next": "15.0.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "prettier": "^3.1.0",
+    "prisma": "^5.7.0",
+    "@prisma/client": "^5.7.0"
+  }
+}
